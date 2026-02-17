@@ -1,0 +1,6 @@
+
+{
+  "name": "VOGUE - Next-Gen E-commerce",
+  "description": "A high-end clothing store featuring a personal fashion stylist, dynamic product filtering, and a seamless shopping experience.",
+  "requestFramePermissions": ["camera", "microphone"]
+}
